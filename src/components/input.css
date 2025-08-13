@@ -1,0 +1,182 @@
+.main_input{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.input_1{
+    display: flex;
+    flex-direction: column;
+}
+
+.input_2{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: auto;
+
+
+
+}
+
+.textbox1{
+    background-color: antiquewhite;
+    width: 110px;
+    height: 50px;
+}
+
+
+/* App.css */
+.text_header1 {
+  font-family: 'Cartoon Free', sans-serif;
+  font-size: 30px;
+}
+
+.ibm-plex-sans-thai-looped-medium {
+  font-family: "IBM Plex Sans Thai Looped", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.InputText{
+    background-color: rgb(248, 248, 248);
+    height: 100px;
+    width: auto;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-self: center;
+
+}
+
+
+.btnheart{
+    width: 150px;
+    height: 60px;
+    background-color:  rgb(248, 248, 248);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 32px;
+    align-items: center;
+    gap: 12px;
+    color: gray;
+    font-weight: bold;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgb(241, 241, 240);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+    &:hover {
+        background-color: rgb(255, 255, 255); }
+    align-self: center;
+}
+
+
+.card-row {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.card-option {
+  min-width: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #f0f0f0;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-family: 'IBM Plex Sans Thai Looped', sans-serif;
+}
+
+.card-option:hover {
+  background-color: #d0d0ff;
+}
+
+.card-option.selected {
+  background-color: #f079a1;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* 🗯 Cloud Text Box */
+.cloud-box {
+    position: absolute;
+    top: -60px; /* ปรับตำแหน่งให้อยู่เหนือ .card-row */
+    left: 20px;
+    background: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+    max-width: 300px;
+    z-index: 5;
+}
+
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ccc;
+    border-top-color: #555;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.progress-container {
+    width: 200px;
+    height: 10px;
+    background-color: #eee;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #007bff;
+    transition: width 0.1s linear;
+}
+
+.mirror-text {
+  transform: scaleX(-1); /* กลับด้านซ้าย-ขวา */
+  display: inline-block; /* ป้องกันบั๊กกับ text inline */
+  font-size: 50px;
+  animation: blink 5s infinite;
+}
+
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
